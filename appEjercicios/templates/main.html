@@ -1,0 +1,44 @@
+{% extends 'base.html' %}
+
+{% block title %}Ejercicio 1{% endblock title %}
+{% block css %}
+<link href="cover.css" rel="stylesheet" />
+{% endblock css %}
+
+
+{% block main %}
+<body class="d-flex text-center text-bg-dark" style="height:100vh;">
+
+  <div class="cover-container d-flex w-100 h-100 p-3 mx-auto flex-column justify-content-center">
+    <main class="px-3 d-flex" style="height: 100vh;">
+        <div class="container d-flex flex-column justify-content-center">
+
+            <h1>Ejercicios Back End</h1>
+            <div class="botones d-flex flex-row justify-content-around btn-customized" style="width: 100%; padding:10vh">
+              <p class="lead">
+                  <a href="{% url 'ejercicio1' %}" class="btn btn-lg btn-light fw-bold border-white bg-white btn-customized"
+                    >Ejercicio 1</a
+                  >
+                </p>
+                <p class="lead">
+                  <a href="{% url 'ejercicio2' %}" class="btn btn-lg btn-light fw-bold border-white bg-white btn-customized"
+                    >Ejercicio 2</a
+                  >
+                </p>
+                <p class="lead">
+                  <a href="{% url 'ejercicio3' %}" class="btn btn-lg btn-light fw-bold border-white bg-white btn-customized"
+                    >Ejercicio 3</a
+                  >
+                </p>
+                <p class="lead">
+                  <a href="{% url 'ejercicio4' %}" class="btn btn-lg btn-light fw-bold border-white bg-white btn-customized"
+                    >Ejercicio 4</a
+                  >
+                </p>
+            </div>
+        </div>
+
+    </main>
+  </div>
+</body>
+{% endblock main %}
